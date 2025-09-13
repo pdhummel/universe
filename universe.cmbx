@@ -1,0 +1,16 @@
+<Combine fileversion="1.0" name="universe" description="">
+  <StartMode startupentry="universe" single="True">
+    <Execute entry="universe" type="None" />
+  </StartMode>
+  <Entries>
+    <Entry filename=".\.\universe.prjx" />
+  </Entries>
+  <Configurations active="Debug">
+    <Configuration name="Release">
+      <Entry name="universe" configurationname="Debug" build="False" />
+    </Configuration>
+    <Configuration name="Debug">
+      <Entry name="universe" configurationname="Debug" build="False" />
+    </Configuration>
+  </Configurations>
+</Combine>

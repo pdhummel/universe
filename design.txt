@@ -1,0 +1,48 @@
+EventListener
+
+Game:
+gameStarted()
+turnStarted()
+turnEnded()
+playerGone()
+yearEnded()
+gameEnded()
+galaxyCreated()
+
+Launch:
+planetAttacked()
+planetReinforced()
+planetConquered()
+attackFailed()
+attackerKilled()
+defenderKilled()
+
+Player:
+playerLost()
+playerWon()
+turnStarted()
+turnEnded()
+
+-----------------------------------------------
+
+Add Human Player
+Add Computer Player
+Generate Galaxy
+Start Game
+
+Launch
+List Planets
+Inspect Planet
+Calculate Distance
+End Turn
+
+-----------------------------------------------
+ConsoleUI
+ConsoleGameMenu
+ConsoleTurnMenu
+ConsoleGameHandler
+ConsoleLaunchHandler
+
+
+
+
